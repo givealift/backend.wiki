@@ -1,13 +1,40 @@
+# ROUTE
+
+## GET ../route/list
+List all routes.
+
+## POST ../route/add
+__body__
+```
+{
+        "from" : {
+		"city" : {
+			"cityId" : CITY_ID
+		},
+		"street" : "STREET_NAME",
+		"buildingNumber" : BUILDING_NAME
+	},
+	"to" : {
+		"city" : {
+			"cityId" : CITY_ID
+		},
+		"street" : "STREET_NAME",
+		"buildingNumber" : BUILDING_NAME
+	}
+	
+	
+}
+```
+Adds route to database.
+
+
+
 # CITY
 
-## GET
-
-### ../city/list
+## GET ../city/list
 List all cities informations.
 
-## PUT
-
-### ../city/update
+## PUT ../city/update
 __body__
 ```
 [
@@ -23,3 +50,4 @@ __body__
     ...
 ]
 ```
+Updates cities in database.
