@@ -34,6 +34,9 @@ Adds route to database.
 ## GET ../city/list
 List all cities informations.
 
+## GET ../city/generate
+Generates all cities.
+
 ## PUT ../city/update
 __body__
 ```
