@@ -31,6 +31,9 @@ Adds route to database.
 
 # CITY
 
+## GET ../city/search/{name}
+List cities which starts with _{name}_ ordered by city population.
+
 ## GET ../city/list
 List all cities informations.
 
