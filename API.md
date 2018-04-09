@@ -70,7 +70,7 @@ Updates cities in database.
   "username":"admin",
   "password":"admin"   
 }`  
-_zwraca tokena_
+_zwraca token_
 
 Header do wszystkich zapytań po zalogowaniu: 
 `Authorization : Bearer _TOKEN_ `
