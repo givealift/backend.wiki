@@ -57,3 +57,22 @@ __body__
 ]
 ```
 Updates cities in database.
+
+# User
+## POST api/user/signup
+`{
+  "username":"admin",
+  "password":"admin"   
+} ` 
+
+## POST api/authenticate
+`{
+  "username":"admin",
+  "password":"admin"   
+}`  
+_zwraca tokena_
+
+## GET  api/facebook/url
+_zwraca url pod którego należy przekierować użytkownika przy logowaniu_
+
+
