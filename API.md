@@ -71,7 +71,8 @@ Updates cities in database.
   "password":"admin"   
 }`  
 _zwraca tokena_
-Header do zapytań po zalogowaniu: 
+
+Header do wszystkich zapytań po zalogowaniu: 
 Authorization : Bearer _zwrócony token_
 
 
