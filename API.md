@@ -71,6 +71,9 @@ Updates cities in database.
   "password":"admin"   
 }`  
 _zwraca tokena_
+Header do zapytań po zalogowaniu: 
+Authorization : Bearer _zwrócony token_
+
 
 ## GET  api/facebook/url
 _zwraca url pod którego należy przekierować użytkownika przy logowaniu_
