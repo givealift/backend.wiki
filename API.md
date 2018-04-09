@@ -73,7 +73,7 @@ Updates cities in database.
 _zwraca tokena_
 
 Header do wszystkich zapytań po zalogowaniu: 
-`Authorization : Bearer _**zwrócony token**_`
+`Authorization : Bearer _TOKEN_ `
 
 
 ## GET  api/facebook/url
