@@ -3,6 +3,17 @@
 ## GET ../route/list
 List all routes.
 
+
+## GET ../route/search?from=CITY_ID$to=CITY_ID&date=yyyy-MM-dd
+
+### example
+```
+../route/search?from=2&to=4&date=2018-04-10
+```
+
+List all routes from city `from` to city `to` on date `date`.
+
+
 ## POST ../route/add
 __body__
 ```
@@ -29,7 +40,7 @@ __body__
 	
 }
 ```
-### EXAMPLE
+### example
 ```
 {
   	"ownerId" :1, 
