@@ -21,7 +21,8 @@ __body__
 		"street" : "STREET_NAME",
 		"buildingNumber" : BUILDING_NAME
 	}
-	
+	"numberOfSeats" : NO_SEATES,
+	"departureTime" : "yyyy-MM-dd HH:mm"
 	
 }
 ```
