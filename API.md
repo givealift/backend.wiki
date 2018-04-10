@@ -29,6 +29,30 @@ __body__
 	
 }
 ```
+### EXAMPLE
+```
+{
+  	"ownerId" :1, 
+    "from" : {
+		"city" : {
+			"cityId" : 2
+		},
+		"street" : "street 12",
+		"buildingNumber" : 2
+	},
+	"to" : {
+		"city" : {
+			"cityId" : 4
+		},
+		"street" : "street 2",
+		"buildingNumber" : 5
+	},
+	"departureTime" : "2018-04-10 21:30",
+  	"numberOfSeats" : 3,
+	"numberOfOccupiedSeats" : 0,
+	"price" : 40.0
+}
+```
 Adds route to database.
 
 
