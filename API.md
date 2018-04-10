@@ -7,6 +7,7 @@ List all routes.
 __body__
 ```
 {
+       "ownerId" : CURRENT_LOGGED_USER_ID,
         "from" : {
 		"city" : {
 			"cityId" : CITY_ID
