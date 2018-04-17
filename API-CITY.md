@@ -1,25 +1,25 @@
 
 ***
 
-# GET ../api/city/?search=NAME&limit=LIMIT
+# GET ../api/city/search?search=NAME&limit=LIMIT
 
 ## Description:
 List cities which starts with _NAME_ ordered by city population.
 ## Example:
-http://localhost:8080/api/city/?search=Kra&limit=10
+http://localhost:8080/api/city/search?search=K&limit=2
 
 ***
 
-# GET ../api/city/list
+# GET ../api/city
 
 ## Description:
 List all cities informations.
 ## Example:
-http://localhost:8080/api/city/list
+http://localhost:8080/api/city
 
 ***
 
-# GET ../city/generate?limit=LIMIT
+# POST ../city/generate?limit=LIMIT
 
 ## Description:
 Generates cities.
@@ -28,4 +28,5 @@ http://localhost:8080/api/city/generate?limit=10
 
 
 ***
+
 
