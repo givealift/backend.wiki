@@ -57,9 +57,9 @@ http://localhost:8080/api/route/
 
 ***
 
-# GET ../api/route?from=CITY_ID$to=CITY_ID&date=yyyy-MM-dd
+# GET ../api/route/search?from=CITY_ID$to=CITY_ID&date=yyyy-MM-dd
 
-##Description:
+## Description:
 List all routes from city `from` to city `to` on date `date`.
 ## Example:
 http://localhost:8080/api/route/search?from=2&to=4&date=2018-04-10
@@ -69,7 +69,7 @@ http://localhost:8080/api/route/search?from=2&to=4&date=2018-04-10
 
 # GET ../api/route/ID
 
-##Description:
+## Description:
 Returns route with _ID_.
 ## Example:
 http://localhost:8080/api/route/202
