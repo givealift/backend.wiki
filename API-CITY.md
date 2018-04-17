@@ -4,7 +4,7 @@
 # GET ../api/city/?search=NAME&offset=OFFSET&limit=LIMIT
 
 ## Description:
-List cities which starts with _{name}_ ordered by city population.
+List cities which starts with _NAME_ ordered by city population.
 ## Example:
 http://localhost:8080/api/city/?search=Kra&offset=0&limit=10
 
